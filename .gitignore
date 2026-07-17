@@ -1,0 +1,8 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+experiments.jsonl
+conclusions.md
+.DS_Store
